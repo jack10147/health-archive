@@ -1,2 +1,1 @@
-# health-archive
-Standalone personal archive web interface. No private records or credentials.
+Standalone personal archive interface. This repository contains application code only. Actual records and files are stored in a separate authenticated database.
